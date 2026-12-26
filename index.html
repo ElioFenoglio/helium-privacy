@@ -12,9 +12,9 @@
 </head>
 <body>
 <h1>Helium Launcher – Informativa sulla privacy</h1>
-<p class="muted">Ultimo aggiornamento: 22 dicembre 2026</p>
+<p class="muted">Ultimo aggiornamento: 26 dicembre 2026</p>
 
-<p>Helium Launcher è un launcher (schermata Home) per Android. Lo sviluppatore non raccoglie, non vende e non condivide dati personali. L'app non contiene pubblicità, strumenti di analisi o di tracciamento.</p>
+<p>Helium Launcher è un launcher (schermata Home) per Android. Lo sviluppatore non vende e non condivide dati personali. L'unico dato che raccoglie è un codice del telefono, solo se usi la prova gratuita di Helium Launcher Pro (vedi sotto). L'app non contiene pubblicità, strumenti di analisi o di tracciamento.</p>
 
 <h2>Dati che restano sul telefono</h2>
 <ul>
@@ -32,10 +32,11 @@
   <li><b>Categorie delle app</b>: per raggruppare le app per categoria, Helium consulta la pagina pubblica di Google Play di un'app usando solo il suo nome di pacchetto (ad esempio <i>com.example.app</i>). Non vengono inviati dati che ti identificano e lo sviluppatore non riceve nulla.</li>
   <li><b>Backup su Google Drive</b> (facoltativo, solo se lo attivi): il backup delle impostazioni e della disposizione della Home viene salvato nel <b>tuo</b> account Google Drive, in una cartella riservata all'app non visibile tra i tuoi file. Lo sviluppatore non ha accesso a questi dati. Puoi eliminarli da Google Drive → Impostazioni → Gestisci app.</li>
   <li><b>Backup di Android</b>: se nel telefono è attivo il backup di Google, Android può copiare impostazioni e disposizione della Home nel tuo account Google, come per le altre app. Si gestisce dalle impostazioni di Android.</li>
-  <li><b>Prova gratuita di Helium Launcher Pro</b>: per far valere la prova una sola volta, la data d'inizio viene salvata nel servizio Block Store di Google Play services. Può restare sul telefono anche dopo la disinstallazione e, se il backup di Google è attivo, passare a un nuovo telefono. Lo sviluppatore non la riceve.</li>
+  <li><b>Prova gratuita di Helium Launcher Pro</b>: per far valere la prova una sola volta, la data d'inizio viene salvata nel servizio Block Store di Google Play services. Può restare sul telefono anche dopo la disinstallazione e, se il backup di Google è attivo, passare a un nuovo telefono. Inoltre, quando attivi la prova (o se l'hai già usata con una versione precedente), Helium salva in un registro online dello sviluppatore, ospitato da Google Firebase, la data d'inizio e un codice ricavato dall'identificativo Android del telefono (ANDROID_ID). L'identificativo vero non viene inviato e dal codice non si può risalire al tuo nome o al tuo account. Per verificare che la richiesta venga dall'app originale si usa Google Play Integrity. Questi dati servono solo a impedire di ripetere la prova, viaggiano cifrati e restano finché la prova gratuita viene offerta. Per chiederne la cancellazione scrivi all'indirizzo in fondo.</li>
   <li><b>Acquisto di Helium Launcher Pro</b>: il pagamento è gestito interamente da Google Play. Lo sviluppatore non riceve i dati di pagamento.</li>
   <li><b>Google Feed</b>: se lo apri, viene caricata la pagina di Google News o Discover, soggetta all'informativa sulla privacy di Google.</li>
-  <li><b>Pagina Notizie e Discover di Helium</b> (solo se le attivi): Helium scarica le notizie direttamente dai siti delle fonti scelte o da Google News, e le immagini e i loghi dai siti delle testate e da Google. A Google News vengono inviati la lingua, il paese, gli argomenti e gli interessi che hai scritto. Come per qualsiasi sito, questi servizi vedono l'indirizzo IP del telefono. Helium non invia il tuo nome o il tuo account.</li>
+  <li><b>Pagina Notizie e Discover di Helium</b> (solo se le attivi): Helium scarica le notizie direttamente dai siti delle fonti scelte o da Google News, e le immagini e i loghi dai siti delle testate e da Google. Per le notizie di Google News, che non contengono foto, Helium ricava da Google News l'indirizzo dell'articolo e ne legge la foto di anteprima dalla pagina della testata. A Google News vengono inviati la lingua, il paese, gli argomenti e gli interessi che hai scritto. Come per qualsiasi sito, questi servizi vedono l'indirizzo IP del telefono. Helium non invia il tuo nome o il tuo account.</li>
+  <li><strong>Home Assistant</strong> (solo se lo attivi in Lab): Helium apre la pagina di Home Assistant all'indirizzo che scrivi tu e si collega solo a quel server, più gli eventuali contenuti esterni inclusi nelle tue schede. L'accesso avviene nella pagina di Home Assistant: la sessione resta nella memoria dell'app sul telefono, non entra nei backup e lo sviluppatore non la riceve. L'indirizzo e le schede scelte sono salvati con le impostazioni e la disposizione della Home, quindi anche nei backup. Con un indirizzo http i dati viaggiano senza crittografia.</li>
   <li><b>Recensione</b>: la scheda con le stelle è di Google Play, che gestisce la valutazione.</li>
 </ul>
 
@@ -51,8 +52,8 @@
 <hr>
 
 <h1>Helium Launcher – Privacy policy</h1>
-<p class="muted">Last updated: December 22, 2026</p>
-<p>Helium Launcher is a home screen launcher for Android. The developer does not collect, sell or share personal data. The app contains no ads, analytics or tracking.</p>
+<p class="muted">Last updated: December 26, 2026</p>
+<p>Helium Launcher is a home screen launcher for Android. The developer does not sell or share personal data. The only data collected is a phone code, and only if you use the Helium Launcher Pro free trial (see below). The app contains no ads, analytics or tracking.</p>
 <h2>Data that stays on your phone</h2>
 <ul>
   <li><b>Installed apps</b>: used to show, search and organize your apps.</li>
@@ -68,10 +69,11 @@
   <li><b>App categories</b>: to group apps by category, Helium looks up an app's public Google Play page using only its package name. No identifying data is sent, and the developer receives nothing.</li>
   <li><b>Google Drive backup</b> (optional): saved in <b>your own</b> Google Drive, in a hidden app folder the developer cannot access. You can delete it from Google Drive → Settings → Manage apps.</li>
   <li><b>Android backup</b>: if Google backup is on, Android may copy settings and home layout to your Google Account, as for other apps. You manage it in Android settings.</li>
-  <li><b>Helium Launcher Pro free trial</b>: so that the trial can be used only once, its start date is saved in the Block Store service of Google Play services. It may remain on the phone after uninstalling and, if Google backup is on, move to a new phone. The developer does not receive it.</li>
+  <li><b>Helium Launcher Pro free trial</b>: so that the trial can be used only once, its start date is saved in the Block Store service of Google Play services. It may remain on the phone after uninstalling and, if Google backup is on, move to a new phone. In addition, when you start the trial (or if you already used it with an earlier version), Helium saves its start date and a code derived from the phone's Android identifier (ANDROID_ID) in the developer's online registry, hosted by Google Firebase. The actual identifier is not sent, and the code cannot be traced back to your name or account. Google Play Integrity is used to verify that the request comes from the original app. This data is used only to prevent the trial from being repeated, is encrypted in transit and is kept for as long as the free trial is offered. To ask for its deletion, write to the address below.</li>
   <li><b>Helium Launcher Pro purchase</b>: handled entirely by Google Play; the developer does not receive payment details.</li>
   <li><b>Google Feed</b>: opening it loads Google News/Discover, subject to Google's privacy policy.</li>
-  <li><b>News page and Helium Discover</b> (only if you turn them on): Helium downloads news directly from the sites of the sources you choose or from Google News, and images and logos from publishers' sites and Google. Your language, country, topics and the interests you typed are sent to Google News. As with any website, these services see your phone's IP address. Helium does not send your name or account.</li>
+  <li><b>News page and Helium Discover</b> (only if you turn them on): Helium downloads news directly from the sites of the sources you choose or from Google News, and images and logos from publishers' sites and Google. For Google News stories, which carry no photos, Helium gets the article's address from Google News and reads its preview image from the publisher's page. Your language, country, topics and the interests you typed are sent to Google News. As with any website, these services see your phone's IP address. Helium does not send your name or account.</li>
+  <li><strong>Home Assistant</strong> (only if you turn it on in Lab): Helium opens the Home Assistant page at the address you enter and connects only to that server, plus any external content included in your dashboards. You sign in on the Home Assistant page: the session stays in the app's storage on your phone, is not included in backups, and the developer does not receive it. The address and chosen views are saved with your settings and home layout, so they are also in backups. With an http address, data travels unencrypted.</li>
   <li><b>Reviews</b>: the star rating card belongs to Google Play, which handles the rating.</li>
 </ul>
 <h2>Contact</h2>
